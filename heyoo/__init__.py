@@ -92,7 +92,7 @@ class WhatsApp(object):
             ```python
             from whatsapp import WhatsApp
             whatsapp = WhatsApp(token, phone_number_id)
-            await whatsapp.send_reaction("\uD83D\uDE00", "wamid.HBgLM...", "5511999999999")
+            await whatsapp.send_reaction("wamid.HBgLM...", "5511999999999")
             ```
         """
         data = {
